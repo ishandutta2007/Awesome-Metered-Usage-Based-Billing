@@ -71,24 +71,24 @@ The global usage-based billing and subscription management market is estimated a
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   **Open-source usage-based billing platform** (AGPL-3.0)—turns pricing and customer usage into invoices. **Core model**: **Products**, **Billable metrics**, **Rate Cards and Rates**, **Plans**, and **Contracts**. **Critical distinction**: **metered** billable metrics reset to zero at the end of each billing period; **recurring** metrics persist across periods and accumulate. **Best for**: teams wanting a self-hosted billing platform with clear metered vs. recurring semantics and rate-card-based pricing.
 
-- **[Flexprice](https://github.com/flexprice/flexprice)** [![GitHub stars](https://img.shields.io/github/stars/flexprice/flexprice?style=social&color=white)](https://github.com/flexprice/flexprice/stargazers)  
+- **[Flexprice](https://github.com/flexprice/flexprice)** [![GitHub_Stars](https://img.shields.io/github/stars/flexprice/flexprice?style=social&color=white)](https://github.com/flexprice/flexprice/stargazers)  
   **Usage-based metering and billing for developers**—open-source and self-hostable, composable with existing payment processors (Stripe, Chargebee) rather than replacing them. **Best for**: teams wanting to add usage metering, credits, and pricing on top of existing billing infrastructure.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   **Open-source subscription billing and payments platform** (Apache 2.0)—**in production since 2010**. **Core capabilities**: catalogs and pricing, subscriptions, **usage metering**, invoicing, payments across gateways, credits, tax, and dunning. **Support model**: free to use with **no support and no SLA**—community help via mailing list and GitHub issues; **Aviate** is the enterprise edition with premium support. **Best for**: teams wanting a battle-tested, modular subscription billing platform with usage metering.
 
-- **[OpenMeter](https://github.com/openmeterio/openmeter)** [![GitHub stars](https://img.shields.io/github/stars/openmeterio/openmeter?style=social&color=white)](https://github.com/openmeterio/openmeter/stargazers)  
+- **[OpenMeter](https://github.com/openmeterio/openmeter)** [![GitHub_Stars](https://img.shields.io/github/stars/openmeterio/openmeter?style=social&color=white)](https://github.com/openmeterio/openmeter/stargazers)  
   **Open-source metering and billing platform for AI, agentic, and DevTool monetization** (Apache 2.0). **Real-time metering**: ingest events in CloudEvents format, define meters with flexible aggregations (SUM, COUNT, AVG, MIN, MAX), and query usage in real time. **Architecture**: Go, PostgreSQL, ClickHouse, Kafka, TypeSpec. **Critical caveat**: **releases are beta and can include breaking changes**. **Best for**: teams wanting an Apache 2.0 metering and billing engine built for high-volume events and LLM cost tracking.
 
-- **[Meteroid](https://github.com/meteroid-oss/meteroid)** [![GitHub stars](https://img.shields.io/github/stars/meteroid-oss/meteroid?style=social&color=white)](https://github.com/meteroid-oss/meteroid/stargazers)  
+- **[Meteroid](https://github.com/meteroid-oss/meteroid)** [![GitHub_Stars](https://img.shields.io/github/stars/meteroid-oss/meteroid?style=social&color=white)](https://github.com/meteroid-oss/meteroid/stargazers)  
   **Open-source billing platform** designed for hybrid, subscription, and usage-based pricing models—offering end-to-end usage metering, plan definitions, credits, invoicing, and payments. **Best for**: teams looking for a modern open-source billing engine supporting hybrid usage + subscription workflows.
 
-- **[Microsoft Metered Billing Accelerator](https://github.com/microsoft/metered-billing-accelerator)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/metered-billing-accelerator?style=social&color=white)](https://github.com/microsoft/metered-billing-accelerator/stargazers)  
+- **[Microsoft Metered Billing Accelerator](https://github.com/microsoft/metered-billing-accelerator)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/metered-billing-accelerator?style=social&color=white)](https://github.com/microsoft/metered-billing-accelerator/stargazers)  
   **Open-source metering accelerator** designed for developers aggregating and reporting software usage data directly to marketplace metering APIs (such as the Microsoft Azure Marketplace SaaS metering service). **Best for**: ISVs publishing metered SaaS offers on Azure Marketplace.
 
 
